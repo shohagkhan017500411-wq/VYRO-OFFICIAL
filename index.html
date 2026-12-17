@@ -2,270 +2,75 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090914">
-<title>VYRO OFFICIAL | Download App</title>
-<meta name="description" content="Download the official VYRO Android app.">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>VYRO Store</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  font-family:Arial,sans-serif;
-  background:#090914;
-  color:#fff;
-  line-height:1.6;
-}
-header{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:18px 7%;
-  background:#111122;
-  border-bottom:1px solid #292944;
-  position:sticky;
-  top:0;
-  z-index:10;
-}
-.logo{font-size:23px;font-weight:900;color:#a78bfa}
-.logo span{color:#fff}
-nav a{
-  color:#ddd;
-  text-decoration:none;
-  margin-left:18px;
-  font-size:14px;
-}
-.hero{
-  text-align:center;
-  padding:65px 20px 55px;
-  background:radial-gradient(ellipse at top,#34206b 0%,#111122 48%,#090914 80%);
-}
-.tag{
-  display:inline-block;
-  padding:7px 15px;
-  border:1px solid #7653d6;
-  border-radius:30px;
-  color:#c4b5fd;
-  font-size:12px;
-  margin-bottom:18px;
-}
-.hero h1{font-size:43px;line-height:1.2;margin-bottom:15px}
-.hero h1 span{color:#a78bfa}
-.hero p{color:#bbb;max-width:550px;margin:0 auto 25px}
-.btn{
-  display:inline-block;
-  background:linear-gradient(90deg,#7c3aed,#a855f7);
-  color:#fff;
-  text-decoration:none;
-  padding:14px 30px;
-  border-radius:12px;
-  font-weight:bold;
-  box-shadow:0 8px 25px #7c3aed55;
-  transition:.2s;
-}
-.btn:hover{opacity:.85;transform:translateY(-2px)}
-section{padding:55px 7%;text-align:center}
-.section-title{font-size:29px;margin-bottom:12px}
-.subtitle{color:#999;margin-bottom:30px}
-.download-card{
-  max-width:520px;
-  margin:25px auto 0;
-  background:#151527;
-  border:1px solid #393052;
-  border-radius:22px;
-  padding:30px 22px;
-}
-.app-icon{
-  width:90px;
-  height:90px;
-  margin:0 auto 18px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:23px;
-  background:linear-gradient(135deg,#7c3aed,#c084fc);
-  font-size:35px;
-  font-weight:900;
-}
-.download-card h3{font-size:25px;margin-bottom:8px}
-.details{
-  display:flex;
-  justify-content:center;
-  gap:20px;
-  flex-wrap:wrap;
-  color:#aaa;
-  font-size:13px;
-  margin:20px 0;
-}
-.note{color:#888;font-size:12px;margin-top:15px}
-.about-card{
-  max-width:850px;
-  margin:auto;
-  padding:28px;
-  background:#151527;
-  border:1px solid #292944;
-  border-radius:18px;
-  text-align:left;
-}
-.about-card p{color:#bbb;margin-top:12px}
-.features{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-  max-width:950px;
-  margin:auto;
-}
-.feature{
-  background:#151527;
-  border:1px solid #292944;
-  padding:25px 15px;
-  border-radius:16px;
-}
-.feature .emoji{font-size:30px;margin-bottom:10px}
-.feature p{color:#999;font-size:13px;margin-top:7px}
-.update{
-  max-width:650px;
-  margin:auto;
-  text-align:left;
-  padding:24px;
-  background:#151527;
-  border:1px solid #292944;
-  border-radius:16px;
-}
-.update p{color:#aaa;margin-top:8px}
-footer{
-  text-align:center;
-  padding:28px 15px;
-  background:#111122;
-  color:#888;
-  font-size:13px;
-  border-top:1px solid #292944;
-}
-footer strong{color:#a78bfa}
-@media(max-width:650px){
-  header{padding:15px 5%}
-  nav a{margin-left:10px;font-size:12px}
-  .hero h1{font-size:35px}
-  .features{grid-template-columns:1fr}
-  section{padding:45px 5%}
-  .about-card{padding:20px}
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial;background:#0b1220;color:white;line-height:1.6}
+header{padding:20px;background:#101a2a;border-bottom:1px solid #26364c}
+.logo{font-size:22px;font-weight:900}
+.logo span{color:#a78bfa}
+main{max-width:800px;margin:auto;padding:22px 15px}
+.app{background:#121d2e;border:1px solid #26364c;border-radius:20px;padding:22px}
+.top{display:flex;gap:18px;align-items:center}
+.icon{width:85px;height:85px;border-radius:22px;background:linear-gradient(140deg,#6d42d8,#b18aff);display:grid;place-items:center;font-size:45px;font-weight:bold}
+h1{font-size:28px}
+small,.muted{color:#aab6c8}
+.verified{color:#35c98a;font-size:13px}
+.buttons{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.btn{padding:12px 25px;border-radius:10px;text-decoration:none;font-weight:bold;text-align:center}
+.install{background:#a78bfa;color:#17102a}
+.download{border:1px solid #536078;color:white}
+.stats{display:flex;justify-content:space-around;gap:10px;flex-wrap:wrap;background:#121d2e;padding:20px;margin:18px 0;border-radius:16px;text-align:center}
+.card{background:#121d2e;border:1px solid #26364c;padding:22px;border-radius:16px;margin-top:16px}
+.card h2{margin-bottom:10px;font-size:20px}
+.card p{color:#b4c0d1;font-size:14px}
+.row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #26364c;font-size:14px}
+footer{text-align:center;padding:25px;color:#8290a5;font-size:12px}
+@media(max-width:500px){.top{align-items:flex-start}.buttons .btn{flex:1}.icon{width:70px;height:70px}}
 </style>
 </head>
-
 <body>
-
-<header>
-  <div class="logo">VYRO <span>OFFICIAL</span></div>
-  <nav>
-    <a href="#download">Download</a>
-    <a href="#about">About</a>
-    <a href="#updates">Updates</a>
-  </nav>
-</header>
-
-<!-- DOWNLOAD AREA AT TOP -->
-<div class="hero" id="download">
-  <div class="tag">✦ OFFICIAL APP WEBSITE</div>
-  <h1>Download <span>VYRO</span> App</h1>
-  <p>Get the official VYRO Android application. Download the latest version directly from our official website.</p>
-
-  <div class="download-card">
-    <div class="app-icon">V</div>
-    <h3>VYRO APP</h3>
-    <p style="color:#aaa">Official Android Application</p>
-
-    <div class="details">
-      <span>📱 Android</span>
-      <span>Version 1.0.0</span>
-      <span>APK</span>
-    </div>
-
-    <a class="btn"
-       href="https://raw.githubusercontent.com/shohagkhan017500411-wq/VYRO-OFFICIAL/main/VYRO.apk"
-       download="VYRO.apk">
-       Download APK ↓
-    </a>
-
-    <p class="note">Official VYRO application download.</p>
-  </div>
+<header><div class="logo">VYRO <span>STORE</span></div></header>
+<main>
+<div class="app">
+<div class="top">
+<div class="icon">V</div>
+<div>
+<h1>VYRO</h1>
+<div class="muted">VYRO OFFICIAL</div>
+<div class="verified">✓ Official Application</div>
 </div>
-
-<!-- ABOUT VYRO -->
-<section id="about">
-  <h2 class="section-title">About VYRO</h2>
-  <p class="subtitle">Learn more about our application.</p>
-
-  <div class="about-card">
-    <h3>Welcome to VYRO OFFICIAL</h3>
-
-    <p>
-      VYRO is an Android application designed to provide users
-      with a simple and modern mobile experience.
-    </p>
-
-    <p>
-      This website is the official download destination for the
-      VYRO application. Here you can find the app download link,
-      version information and the latest updates.
-    </p>
-
-    <p>
-      Download the application using the button above and enjoy
-      the VYRO experience on your Android device.
-    </p>
-  </div>
-</section>
-
-<!-- FEATURES -->
-<section>
-  <h2 class="section-title">Why VYRO?</h2>
-  <p class="subtitle">A simple and modern app experience.</p>
-
-  <div class="features">
-    <div class="feature">
-      <div class="emoji">⚡</div>
-      <h3>Fast Experience</h3>
-      <p>Designed for a smooth experience.</p>
-    </div>
-
-    <div class="feature">
-      <div class="emoji">🔒</div>
-      <h3>Official Source</h3>
-      <p>Download from the official VYRO website.</p>
-    </div>
-
-    <div class="feature">
-      <div class="emoji">🔄</div>
-      <h3>Latest Updates</h3>
-      <p>Find the latest app version here.</p>
-    </div>
-  </div>
-</section>
-
-<!-- LATEST UPDATES -->
-<section id="updates">
-  <h2 class="section-title">Latest Updates</h2>
-  <p class="subtitle">VYRO app update information.</p>
-
-  <div class="update">
-    <h3>VYRO Version 1.0.0</h3>
-    <p>Initial release information.</p>
-    <p>Platform: Android</p>
-    <p>File type: APK</p>
-  </div>
-</section>
-
-<footer>
-  <p>© <span id="year"></span>
-  <strong>VYRO OFFICIAL</strong>. All rights reserved.</p>
-  <p>Official VYRO App Download Website</p>
-</footer>
-
-<script>
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-</script>
-
+</div>
+<div class="buttons">
+<a class="btn install" href="https://raw.githubusercontent.com/shohagkhan017500411-wq/VYRO-OFFICIAL/main/VYRO.apk" download="VYRO.apk">Install</a>
+<a class="btn download" href="https://raw.githubusercontent.com/shohagkhan017500411-wq/VYRO-OFFICIAL/main/VYRO.apk" download="VYRO.apk">Download APK</a>
+</div>
+</div>
+<div class="stats">
+<div><b>Android</b><br><small>Platform</small></div>
+<div><b>1.0.0</b><br><small>Version</small></div>
+<div><b>APK</b><br><small>Format</small></div>
+</div>
+<div class="card">
+<h2>About this app</h2>
+<p>Welcome to VYRO. Download the official Android application directly from the VYRO Store.</p>
+</div>
+<div class="card">
+<h2>What's new</h2>
+<p>VYRO version 1.0.0 — Initial release.</p>
+</div>
+<div class="card">
+<h2>App details</h2>
+<div class="row"><span>App name</span><b>VYRO</b></div>
+<div class="row"><span>Developer</span><b>VYRO OFFICIAL</b></div>
+<div class="row"><span>Version</span><b>1.0.0</b></div>
+<div class="row"><span>Platform</span><b>Android</b></div>
+<div class="row"><span>File type</span><b>APK</b></div>
+<p style="margin-top:15px;font-size:12px">After downloading, Android will show its installation screen. You must approve installation on your device.</p>
+</div>
+</main>
+<footer>© 2026 VYRO OFFICIAL</footer>
 </body>
 </html>
